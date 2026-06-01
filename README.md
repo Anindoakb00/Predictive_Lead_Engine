@@ -8,7 +8,7 @@
 
 > **A production-grade ML API for lead scoring and conversion probability prediction** — built for B2B agencies and SaaS companies that need real intelligence on their sales pipeline, not guesswork.
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -23,19 +23,19 @@
 - [Troubleshooting](#troubleshooting)
 - [About](#about)
 
-## 🎯 Overview
+##  Overview
 
 The **Predictive Lead Engine** is an intelligent ML-powered API that analyzes lead characteristics and engagement signals to predict conversion probability. It combines firmographic data, behavioral signals, and engagement metrics to deliver actionable insights for your sales team.
 
 ### What It Does
 
 Takes raw lead data (behavior, firmographics, engagement signals) and returns:
-- ✅ **Conversion probability** (0.0 → 1.0 scale)
-- 🏷️ **Score label** — HOT / WARM / COLD
-- 🎬 **Recommended action** — what your sales team should do next
-- 📊 **Confidence score** — model confidence in the prediction
+-  **Conversion probability** (0.0 → 1.0 scale)
+-  **Score label** — HOT / WARM / COLD
+-  **Recommended action** — what your sales team should do next
+-  **Confidence score** — model confidence in the prediction
 
-## ⚡ Features
+##  Features
 
 - **Fast Single & Batch Scoring** — Score leads individually or process hundreds in parallel
 - **Real-time Predictions** — Sub-100ms latency for single-lead scoring
@@ -46,7 +46,7 @@ Takes raw lead data (behavior, firmographics, engagement signals) and returns:
 - **Input Validation** — Strict Pydantic schema validation
 - **CORS Support** — Ready for web frontend integration
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Run Locally
 
@@ -301,11 +301,11 @@ All lead inputs require:
 
 | Label | Probability | Meaning | Recommended Action |
 |-------|-------------|---------|-------------------|
-| 🔴 **HOT** | 0.7 - 1.0 | High conversion likelihood | Book demo immediately |
-| 🟡 **WARM** | 0.3 - 0.7 | Moderate interest | Nurture email sequence |
-| 🔵 **COLD** | 0.0 - 0.3 | Low conversion likelihood | Long-term nurture |
+|  **HOT** | 0.7 - 1.0 | High conversion likelihood | Book demo immediately |
+|  **WARM** | 0.3 - 0.7 | Moderate interest | Nurture email sequence |
+|  **COLD** | 0.0 - 0.3 | Low conversion likelihood | Long-term nurture |
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 ### Algorithm
 - **Type:** Gradient Boosting (XGBoost)
@@ -338,7 +338,7 @@ Raw Lead Data
 API Response
 ```
 
-## 🌐 Deployment
+##  Deployment
 
 ### Local Development
 
@@ -375,7 +375,7 @@ docker run -d \
 - **Azure:** App Service, Container Instances, Machine Learning
 - **Heroku:** `git push heroku main`
 
-## 💡 Usage Examples
+##  Usage Examples
 
 ### Python Client
 
@@ -433,7 +433,7 @@ scoreLead(lead).then(result => {
 });
 ```
 
-## 🛠️ Development
+##  Development
 
 ### Project Structure
 
@@ -479,7 +479,7 @@ python -m pytest tests/ -v
 python -m pytest tests/test_model.py -v
 ```
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Model fails to load
 ```
@@ -522,17 +522,17 @@ BATCH_SIZE=50  # Reduce from 100
 - [Pydantic Validation](https://docs.pydantic.dev/)
 - [Docker Best Practices](https://docs.docker.com/develop/dev-best-practices/)
 
-## 📄 License
+##  License
 
 MIT License — feel free to use this project in your own applications.
 
-## 👥 About
+##  About
 
 **Predictive Lead Engine** — Built by **Epochs**, a team specializing in custom ML models, AI backends, and intelligent data pipelines for B2B SaaS and agencies.
 
-- 🌐 **Website:** [epochs.cloud](https://epochs.cloud)
-- 💻 **GitHub:** [Anindoakb00](https://github.com/Anindoakb00)
-- 📧 **Contact:** hello@epochs.cloud
+-  **Website:** [epochs.cloud](https://epochs.cloud)
+-  **GitHub:** [Anindoakb00](https://github.com/Anindoakb00)
+-  **Contact:** hello@epochs.cloud
 
 ---
 
